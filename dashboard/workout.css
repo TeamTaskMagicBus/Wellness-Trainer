@@ -1,0 +1,71 @@
+.workouts {
+    display: flex;
+    flex-direction: row;
+    padding: 0cm 2.5cm;
+    column-gap: 1cm;
+}
+
+#workout1 {
+    padding-left: 0.1cm;
+    margin-top: 4.4cm;
+}
+
+#workout2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+#workout21 {
+    border: 2px solid rgb(147, 209, 214);
+    border-radius: 7%;
+    padding: 20px
+}
+#workoutt{
+    padding-top: 80px;
+}
+
+h5 {
+    display: inline-block;
+    border: 2px solid lightblue;
+    color: rgb(28, 136, 203);
+    background-color: aliceblue;
+    border-radius: 15%;
+}
+
+h5:hover {
+    border: 3px solid rgb(28, 136, 203);
+    box-shadow: 0.5cm 0.5cm 2cm;
+}
+
+input {
+    border-radius: 7%;
+}
+
+#workout21:hover {
+    border: 3px solid rgb(28, 136, 203);
+    box-shadow: 0.5cm 0.5cm 2cm;
+    background-color: aliceblue;
+}
+#wokoutt{
+    padding-top:0px ;
+}
+
+@media (max-width:600px) {
+    .workouts {
+        display: flex;
+        flex-direction: column;
+        padding: 0px;
+        margin: 30px;
+        column-gap: 1cm;
+    }
+
+    #workout2 {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    #workout1 {
+        display: none;
+}
+}
